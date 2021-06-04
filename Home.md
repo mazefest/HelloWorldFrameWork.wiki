@@ -76,5 +76,12 @@ and the .xcframework should appear where specified.
 
 ## Adding to your Project
 
+Open up the project you wish to add the framework to and navigate to the targets you wish to add it to. Under the general tab you will find a category `Frameworks, Libraries and Embedded Content` simply drag and drop the .xcframework folder to this area and make sure the status is set to `embed and sign`
+
+![](https://user-images.githubusercontent.com/45981131/120828099-bd923380-c521-11eb-9e66-810170a56f57.png)
+
+## Importing your Framework
+
+Simply import your framework and your done!
 
 
