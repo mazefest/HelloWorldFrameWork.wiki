@@ -70,4 +70,11 @@ xcodebuild -create-xcframework \
 After running this command correctly you will be prompted with
 `xcframework successfully written out to: /Users/****/Desktop/HelloWorldFramework.xcframework`
 
-Installing to targets
+and the .xcframework should appear where specified.
+
+![](https://user-images.githubusercontent.com/45981131/120827552-29c06780-c521-11eb-9056-52c609d9eca4.png)
+
+## Adding to your Project
+
+
+
