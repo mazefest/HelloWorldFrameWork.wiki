@@ -84,4 +84,6 @@ Open up the project you wish to add the framework to and navigate to the targets
 
 Simply import your framework and your done!
 
+![](https://user-images.githubusercontent.com/45981131/120828472-2ed1e680-c522-11eb-9361-34b8dbf97064.png)
+
 
