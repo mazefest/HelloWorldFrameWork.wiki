@@ -1,6 +1,6 @@
 
 ### Creating XCFramework
-You will have to xcarchive for the specific sdk, you can get a list of the sdks with the command; 
+You will have to create a xcarchive for the specific sdk you want the framework to be compatible with, you can get a list of the sdks with the command; 
 
 `xcodebuild -showsdks`
 
@@ -30,7 +30,7 @@ watchOS Simulator SDKs:
 	Simulator - watchOS 7.4       	-sdk watchsimulator7.4
 ```
 
-If you wanted to create a frame work for only the phone and watch simulator you will need to use;
+If you wanted to create a framework for only the phone and watch simulator you will need to use;
 `watch simulator` and `iphonesimulator` when archiving the framework in the following commands.
 
 
@@ -53,5 +53,21 @@ XCODEBUILD archive \
 -sdk iphonesimulator \                                                                                                        
 SKIP_INSTALL=NO   
 ```
+
+Once you run these commands you will see `** ARCHIVE SUCCEEDED **` and the XCArchives will appear where you specified.
+
+![](https://user-images.githubusercontent.com/45981131/120826472-1a8cea00-c520-11eb-8a73-e3edd0a846fe.png)
+
+Next to combine these frame works you will run the following command;
+
+```
+xcodebuild -create-xcframework \                                              
+-framework ~/Desktop/HellowWorld-iphonesimulator.xarchive.xcarchive/Products/Library/Frameworks/HelloWorldFramework.framework \
+-framework ~/Desktop/HellowWorld-watchsimulator.xarchive.xcarchive/Products/Library/Frameworks/HelloWorldFramework.framework \
+-output ~/Desktop/HelloWorldFramework.xcframework
+````
+
+After running this command correctly you will be prompted with
+`xcframework successfully written out to: /Users/****/Desktop/HelloWorldFramework.xcframework`
 
 Installing to targets
